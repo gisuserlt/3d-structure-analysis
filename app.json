@@ -464,31 +464,6 @@
         "installedAt": "2026-12-04T13:39:40.117Z"
       },
       {
-        "id": "building-analysis",
-        "label": "Structure details and comparison",
-        "bundlePath": "./runtime/behaviors/building-analysis-4c236937874b10ca.js",
-        "sourceSha256": "4c236937874b10cafa29a941063e4080186da17a05174d092cc9161726558704",
-        "modulePaths": [],
-        "config": {
-          "layerId": "1a240f1b919-layer-3"
-        },
-        "mounts": [
-          "building-detail"
-        ],
-        "ownedLayerIds": [],
-        "interactions": [
-          {
-            "id": "building-pick",
-            "trigger": {
-              "type": "feature-click",
-              "layerId": "1a240f1b919-layer-3"
-            },
-            "actionId": "building-inspect"
-          }
-        ],
-        "installedAt": "2026-12-07T08:56:21.206Z"
-      },
-      {
         "id": "height-distribution",
         "label": "Structures by height category",
         "bundlePath": "./runtime/behaviors/height-distribution-9832482e20df9c58.js",
@@ -523,6 +498,31 @@
         "ownedLayerIds": [],
         "interactions": [],
         "installedAt": "2026-12-07T08:56:34.595Z"
+      },
+      {
+        "id": "building-analysis",
+        "label": "Structure details and comparison",
+        "bundlePath": "./runtime/behaviors/building-analysis-5fecad3948572797.js",
+        "sourceSha256": "5fecad3948572797f890683f6454df61df603b2c270e273297586df3c75d6501",
+        "modulePaths": [],
+        "config": {
+          "layerId": "1a240f1b919-layer-3"
+        },
+        "mounts": [
+          "building-detail"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "building-pick",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a240f1b919-layer-3"
+            },
+            "actionId": "building-inspect"
+          }
+        ],
+        "installedAt": "2026-12-08T11:10:10.788Z"
       }
     ]
   },

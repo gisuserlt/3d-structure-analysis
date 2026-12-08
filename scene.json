@@ -332,7 +332,7 @@
     "environment": {
       "lighting": {
         "type": "sun",
-        "datetime": 1773570161000
+        "datetime": 1773570160000
       },
       "atmosphereEnabled": true,
       "starsEnabled": true,
